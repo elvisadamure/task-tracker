@@ -1,5 +1,5 @@
-def greet(name):
-    print(f"Hello, {name}!")
+def greet(user_name):
+    print(f"Hello, {user_name}!")
 
 greet("world")
 
