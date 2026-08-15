@@ -4,3 +4,5 @@ def greet(name):
 greet("world")
 
 // comment: This function takes a name as input and prints a greeting message.
+
+print name 
